@@ -54,7 +54,7 @@ politicians.to_csv(
     index=False
 )
 
-# Overall performance summary
+# Overall performance summary 
 summary = []
 
 for period in ["6M", "12M"]:
