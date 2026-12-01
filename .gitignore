@@ -1,0 +1,9 @@
+# Large generated data files (exceed GitHub size limits; regenerate with src/ scripts)
+*.db
+data/processed/stock_prices.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
